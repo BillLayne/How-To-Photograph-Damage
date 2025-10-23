@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete guide on how to properly photograph car accident damage for insurance claims - Bill Layne Insurance Agency">
+    <title>How to Photograph Car Accident Damage | Bill Layne Insurance</title>
+    
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #2563eb;
+            --primary-blue-dark: #1d4ed8;
+            --accent-green: #10b981;
+            --accent-orange: #f97316;
+            --accent-red: #ef4444;
+            --text-gray: #1e293b;
+            --text-gray-secondary: #64748b;
+            --text-light: #94a3b8;
+            --bg-light: #f9fafb;
+            --white: #ffffff;
+            --border-light: #e5e7eb;
+            --yellow-light: #fef3c7;
+            --yellow-border: #fbbf24;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: var(--text-gray);
+            background-color: var(--bg-light);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+            color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.25rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .header .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .header .agency-info {
+            font-size: 0.95rem;
+            margin-top: 20px;
+        }
+
+        .header .phone {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 15px 0;
+            letter-spacing: 0.5px;
+        }
+
+        /* Emergency Banner */
+        .emergency-banner {
+            background: var(--accent-red);
+            color: var(--white);
+            padding: 20px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .emergency-banner .icon {
+            font-size: 1.5rem;
+            margin-right: 10px;
+        }
+
+        /* Quick Checklist */
+        .quick-checklist {
+            background: var(--yellow-light);
+            border: 3px solid var(--yellow-border);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .quick-checklist h2 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-gray);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 12px;
+            background: var(--white);
+            border-radius: 8px;
+        }
+
+        .checklist-item .icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .checklist-item span {
+            font-size: 0.95rem;
+            color: var(--text-gray);
+            font-weight: 500;
+        }
+
+        /* Main Content Sections */
+        .content-section {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--text-gray);
+            margin-bottom: 15px;
+        }
+
+        .section-header p {
+            font-size: 1.05rem;
+            color: var(--text-gray-secondary);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Step Cards */
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .step-card {
+            display: flex;
+            gap: 20px;
+            padding: 30px;
+            background: var(--bg-light);
+            border-radius: 12px;
+            border-left: 5px solid var(--primary-blue);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .step-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+        }
+
+        .step-number {
+            flex-shrink: 0;
+            width: 60px;
+            height: 60px;
+            background: var(--primary-blue);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            font-weight: 800;
+        }
+
+        .step-content h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-gray);
+            margin-bottom: 12px;
+        }
+
+        .step-content p {
+            font-size: 1rem;
+            color: var(--text-gray-secondary);
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .step-content ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .step-content ul li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+            color: var(--text-gray-secondary);
+            font-size: 0.95rem;
+        }
+
+        .step-content ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-green);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        /* Photo Grid Section */
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .photo-card {
+            background: var(--bg-light);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .photo-card .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .photo-card h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-gray);
+            margin-bottom: 10px;
+        }
+
+        .photo-card p {
+            font-size: 0.9rem;
+            color: var(--text-gray-secondary);
+            line-height: 1.6;
+        }
+
+        /* Do's and Don'ts */
+        .dos-donts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .dos-card, .donts-card {
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .dos-card {
+            background: #ecfdf5;
+            border: 2px solid var(--accent-green);
+        }
+
+        .donts-card {
+            background: #fef2f2;
+            border: 2px solid var(--accent-red);
+        }
+
+        .dos-card h3, .donts-card h3 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .dos-card h3 {
+            color: var(--accent-green);
+        }
+
+        .donts-card h3 {
+            color: var(--accent-red);
+        }
+
+        .dos-card ul, .donts-card ul {
+            list-style: none;
+        }
+
+        .dos-card ul li, .donts-card ul li {
+            padding: 10px 0;
+            padding-left: 35px;
+            position: relative;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .dos-card ul li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-green);
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        .donts-card ul li:before {
+            content: "✗";
+            position: absolute;
+            left: 0;
+            color: var(--accent-red);
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        /* Pro Tips */
+        .pro-tips {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: var(--white);
+            border-radius: 12px;
+            padding: 40px 30px;
+            margin: 30px 0;
+        }
+
+        .pro-tips h3 {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .tip-item {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .tip-item .icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .tip-item h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .tip-item p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        /* Important Notes */
+        .important-note {
+            background: var(--yellow-light);
+            border-left: 5px solid var(--accent-orange);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .important-note .icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .important-note h4 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-gray);
+            margin-bottom: 10px;
+        }
+
+        .important-note p {
+            font-size: 0.95rem;
+            color: var(--text-gray-secondary);
+            line-height: 1.7;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+            color: var(--white);
+            padding: 50px 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .cta-section h2 {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+            min-width: 200px;
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,255,255,0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--text-gray);
+            color: var(--white);
+            padding: 40px 20px 30px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            margin-bottom: 20px;
+        }
+
+        .footer-logo img {
+            max-width: 200px;
+            height: auto;
+        }
+
+        .footer-info {
+            margin-bottom: 20px;
+        }
+
+        .footer-info p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+
+        .footer-phone {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-green);
+            margin: 15px 0;
+        }
+
+        .footer-copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.75rem;
+            }
+
+            .header .subtitle {
+                font-size: 1rem;
+            }
+
+            .header .phone {
+                font-size: 1.25rem;
+            }
+
+            .content-section {
+                padding: 30px 20px;
+            }
+
+            .section-header h2 {
+                font-size: 1.5rem;
+            }
+
+            .step-card {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .step-number {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+
+            .step-content h3 {
+                font-size: 1.25rem;
+            }
+
+            .btn {
+                min-width: 100%;
+            }
+
+            .cta-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .cta-section p {
+                font-size: 1rem;
+            }
+
+            .quick-checklist {
+                padding: 20px;
+            }
+
+            .checklist-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pro-tips h3 {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 30px 15px;
+            }
+
+            .header h1 {
+                font-size: 1.5rem;
+            }
+
+            .content-section {
+                padding: 25px 15px;
+            }
+
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dos-donts-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Printable Checklist Button */
+        .print-button {
+            background: var(--accent-green);
+            color: var(--white);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .print-button:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        <span class="icon">🚨</span>
+        <strong>IMPORTANT:</strong> Always ensure your safety first. Only take photos if it's safe to do so!
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="container">
+            <h1>📸 How to Photograph Car Accident Damage</h1>
+            <p class="subtitle">A comprehensive guide to documenting your accident properly for insurance claims and legal protection</p>
+            <div class="agency-info">
+                <strong>Bill Layne Insurance Agency</strong>
+            </div>
+            <div class="phone">☎️ 336-835-1993</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Quick Checklist -->
+        <div class="quick-checklist">
+            <h2>⚡ Quick Photo Checklist</h2>
+            <p style="text-align: center; color: var(--text-gray-secondary); margin-bottom: 20px;">
+                Keep this list handy in your car. Take these photos immediately after an accident:
+            </p>
+            <div class="checklist-grid">
+                <div class="checklist-item">
+                    <span class="icon">📱</span>
+                    <span>All damage to your vehicle</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="icon">🚗</span>
+                    <span>All damage to other vehicles</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="icon">📍</span>
+                    <span>Accident scene overview</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="icon">🛑</span>
+                    <span>Traffic signs and signals</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="icon">🌧️</span>
+                    <span>Road and weather conditions</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="icon">🚙</span>
+                    <span>License plates (all vehicles)</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="icon">📋</span>
+                    <span>VIN numbers if visible</span>
+                </div>
+                <div class="checklist-item">
+                    <span class="icon">💳</span>
+                    <span>Other driver's insurance card</span>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 25px;">
+                <button class="print-button" onclick="window.print()">🖨️ Print This Guide</button>
+            </div>
+        </div>
+
+        <!-- Why Photos Matter -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>🎯 Why Proper Documentation Matters</h2>
+                <p>Good photographs can make the difference between a smooth claim process and a disputed one. They provide crucial evidence of what happened, protect you from false claims, and help ensure you receive fair compensation.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                <div class="photo-card">
+                    <div class="icon">🛡️</div>
+                    <h4>Protect Your Claim</h4>
+                    <p>Photos provide undeniable evidence of the accident and damage, making it harder for others to dispute your version of events.</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">⚖️</div>
+                    <h4>Legal Protection</h4>
+                    <p>Visual documentation can be crucial if the accident results in a lawsuit or if fault is disputed.</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">💰</div>
+                    <h4>Fair Compensation</h4>
+                    <p>Detailed photos ensure all damage is documented, preventing undervaluation of your claim.</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">⚡</div>
+                    <h4>Faster Processing</h4>
+                    <p>Complete documentation speeds up the claims process and reduces back-and-forth with adjusters.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step-by-Step Guide -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>📝 Step-by-Step Photo Guide</h2>
+                <p>Follow these steps in order to ensure complete documentation of your accident</p>
+            </div>
+
+            <div class="steps-container">
+                <!-- Step 1 -->
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Ensure Safety First</h3>
+                        <p>Before taking any photos, make sure everyone is safe and out of harm's way. If vehicles are blocking traffic and it's safe to do so, move them to the side of the road. Turn on hazard lights.</p>
+                        <ul>
+                            <li>Check if anyone needs medical attention</li>
+                            <li>Call 911 if there are injuries or significant damage</li>
+                            <li>Move to a safe location away from traffic</li>
+                            <li>Set up warning triangles or flares if available</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Take Wide-Angle Scene Photos</h3>
+                        <p>Start by photographing the overall accident scene from multiple angles. These establish context and show the positions of all vehicles, road conditions, and surrounding environment.</p>
+                        <ul>
+                            <li>Capture the scene from at least 4 different angles (front, back, both sides)</li>
+                            <li>Include all vehicles involved in the frame</li>
+                            <li>Show lane markings, traffic signs, and signals</li>
+                            <li>Photograph the entire intersection or road segment</li>
+                            <li>Include any skid marks, debris, or fluid spills</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Document All Vehicle Damage</h3>
+                        <p>Take detailed photos of every damaged area on every vehicle involved. Even minor scratches should be documented.</p>
+                        <ul>
+                            <li>Photograph damage from multiple angles</li>
+                            <li>Take both close-up and medium-distance shots</li>
+                            <li>Include undamaged areas for comparison</li>
+                            <li>Capture damage to bumpers, doors, fenders, windows, lights, mirrors</li>
+                            <li>Document any deployed airbags or interior damage</li>
+                            <li>Take photos of all four corners of each vehicle</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Capture Vehicle Information</h3>
+                        <p>Document identifying information for all vehicles involved. This information is crucial for the insurance claim process.</p>
+                        <ul>
+                            <li>License plates (front and rear of all vehicles)</li>
+                            <li>VIN numbers (visible through windshield or on door jambs)</li>
+                            <li>Vehicle make, model, and color</li>
+                            <li>Odometer reading of your vehicle</li>
+                            <li>Any custom modifications or aftermarket parts</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Photograph Road and Weather Conditions</h3>
+                        <p>Environmental factors can be important for determining fault. Document everything that might have contributed to the accident.</p>
+                        <ul>
+                            <li>Road surface conditions (wet, icy, debris, potholes)</li>
+                            <li>Weather conditions (rain, fog, sun glare)</li>
+                            <li>Traffic control devices (stop signs, yield signs, traffic lights)</li>
+                            <li>Street signs showing location</li>
+                            <li>Any visual obstructions (parked cars, bushes, buildings)</li>
+                            <li>Time of day and lighting conditions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="step-card">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Document Insurance and Personal Information</h3>
+                        <p>Exchange information with the other driver(s) and photograph their documentation to ensure accuracy.</p>
+                        <ul>
+                            <li>Other driver's insurance card (both sides)</li>
+                            <li>Other driver's driver's license</li>
+                            <li>Contact information exchange</li>
+                            <li>Police officer's name and badge number if present</li>
+                            <li>Police report number</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 7 -->
+                <div class="step-card">
+                    <div class="step-number">7</div>
+                    <div class="step-content">
+                        <h3>Photograph Witness Information</h3>
+                        <p>If there are witnesses, their statements can be invaluable. Document their information for follow-up.</p>
+                        <ul>
+                            <li>Write down witness names and contact information</li>
+                            <li>Photograph their contact details (with permission)</li>
+                            <li>Note their location relative to the accident</li>
+                            <li>Ask them to take photos from their perspective</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 8 -->
+                <div class="step-card">
+                    <div class="step-number">8</div>
+                    <div class="step-content">
+                        <h3>Take Final Verification Photos</h3>
+                        <p>Before leaving the scene, do a final check to ensure you've documented everything.</p>
+                        <ul>
+                            <li>Review all photos to ensure they're clear and in focus</li>
+                            <li>Take duplicates of critical shots from different angles</li>
+                            <li>Photograph any additional damage you may have missed</li>
+                            <li>Take a final wide shot of the entire scene</li>
+                            <li>Note the exact time and location (use phone's GPS/timestamp)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- What to Photograph -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>📷 Complete Photo Checklist</h2>
+                <p>Make sure you capture all of these elements at the accident scene</p>
+            </div>
+
+            <div class="photo-grid">
+                <div class="photo-card">
+                    <div class="icon">🚗</div>
+                    <h4>Your Vehicle</h4>
+                    <p>All four sides, close-ups of damage, interior damage, deployed airbags, odometer</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">🚙</div>
+                    <h4>Other Vehicles</h4>
+                    <p>All sides, damage areas, license plates, VIN numbers visible through windshield</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">📍</div>
+                    <h4>Accident Location</h4>
+                    <p>Street names, address numbers, landmarks, intersection overview</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">🛣️</div>
+                    <h4>Road Conditions</h4>
+                    <p>Pavement quality, skid marks, debris, fluid leaks, ice, water, obstacles</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">🌤️</div>
+                    <h4>Weather</h4>
+                    <p>Current conditions, visibility, lighting, puddles, fog, sun glare</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">🚦</div>
+                    <h4>Traffic Controls</h4>
+                    <p>Traffic lights, stop signs, yield signs, speed limit signs, lane markings</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">💳</div>
+                    <h4>Documents</h4>
+                    <p>Insurance cards, driver's licenses, registration, police report number</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">👥</div>
+                    <h4>People & Witnesses</h4>
+                    <p>Witness contact info, bystander positions, police officers present</p>
+                </div>
+                <div class="photo-card">
+                    <div class="icon">🔧</div>
+                    <h4>Property Damage</h4>
+                    <p>Damaged guardrails, fences, mailboxes, buildings, other property</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Do's and Don'ts -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>✅ ❌ Do's and Don'ts</h2>
+                <p>Follow these best practices for the most effective accident documentation</p>
+            </div>
+
+            <div class="dos-donts-grid">
+                <div class="dos-card">
+                    <h3><span>✅</span> DO</h3>
+                    <ul>
+                        <li>Take photos immediately after the accident</li>
+                        <li>Take multiple photos from different angles</li>
+                        <li>Use your phone's timestamp and GPS features</li>
+                        <li>Take both wide shots and close-ups</li>
+                        <li>Photograph even minor scratches and dents</li>
+                        <li>Include reference objects for scale</li>
+                        <li>Take photos in good lighting when possible</li>
+                        <li>Keep your phone camera lens clean</li>
+                        <li>Back up photos immediately to cloud storage</li>
+                        <li>Take more photos than you think you need</li>
+                        <li>Share photos with your insurance company promptly</li>
+                        <li>Save the original high-resolution files</li>
+                    </ul>
+                </div>
+
+                <div class="donts-card">
+                    <h3><span>✗</span> DON'T</h3>
+                    <ul>
+                        <li>Don't put yourself in danger to take photos</li>
+                        <li>Don't photograph injured people without consent</li>
+                        <li>Don't move vehicles until photos are taken (unless unsafe)</li>
+                        <li>Don't delete any photos before claim is settled</li>
+                        <li>Don't use filters or edit the photos</li>
+                        <li>Don't rely only on the other driver's photos</li>
+                        <li>Don't assume the police photos will be enough</li>
+                        <li>Don't forget to photograph undamaged areas</li>
+                        <li>Don't leave the scene before documenting everything</li>
+                        <li>Don't share photos on social media before consulting your insurer</li>
+                        <li>Don't admit fault in photos or captions</li>
+                        <li>Don't compress or reduce photo quality when sharing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pro Tips -->
+        <div class="pro-tips">
+            <h3>💡 Professional Photography Tips</h3>
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <div class="icon">📱</div>
+                    <h4>Use Grid Lines</h4>
+                    <p>Enable your phone's grid feature to keep photos level and properly framed. This makes photos look more professional and easier to analyze.</p>
+                </div>
+                <div class="tip-item">
+                    <div class="icon">🔦</div>
+                    <h4>Watch Your Lighting</h4>
+                    <p>Avoid taking photos directly into the sun. If it's dark, use your flash or flashlight. Take extra photos in different lighting if needed.</p>
+                </div>
+                <div class="tip-item">
+                    <div class="icon">📏</div>
+                    <h4>Show Scale</h4>
+                    <p>Place a common object (coin, phone, credit card) next to damage for size reference. This helps adjusters understand the extent of damage.</p>
+                </div>
+                <div class="tip-item">
+                    <div class="icon">🎯</div>
+                    <h4>Focus on Details</h4>
+                    <p>Tap on the damage area on your phone screen to ensure it's in sharp focus. Blurry photos are much less useful for claims.</p>
+                </div>
+                <div class="tip-item">
+                    <div class="icon">🔄</div>
+                    <h4>Multiple Angles</h4>
+                    <p>Take at least 3 photos of each damaged area from different angles. This provides a complete picture of the damage.</p>
+                </div>
+                <div class="tip-item">
+                    <div class="icon">☁️</div>
+                    <h4>Backup Immediately</h4>
+                    <p>Upload photos to cloud storage (Google Photos, iCloud, Dropbox) right away. Phones can be lost or damaged.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Important Notes -->
+        <div class="important-note">
+            <div class="icon">⚠️</div>
+            <h4>Important Legal Considerations</h4>
+            <p><strong>Privacy:</strong> Be respectful when photographing people. You can photograph vehicles and scenes, but avoid taking photos of injured people without their consent. If someone objects to being photographed, focus on documenting vehicles and the scene instead.</p>
+            <p style="margin-top: 10px;"><strong>Admissions of Fault:</strong> When taking photos or exchanging information, avoid saying "I'm sorry" or "It was my fault." These statements can be used against you. Stick to factual documentation.</p>
+            <p style="margin-top: 10px;"><strong>Social Media:</strong> Do NOT post accident photos on social media before your claim is resolved. Insurance companies and lawyers may monitor social media, and posts can hurt your claim.</p>
+        </div>
+
+        <!-- After the Photos -->
+        <div class="content-section">
+            <div class="section-header">
+                <h2>📤 What to Do With Your Photos</h2>
+                <p>Taking the photos is just the first step. Here's how to use them effectively</p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Backup Immediately</h3>
+                        <p>As soon as possible, upload all photos to cloud storage and email them to yourself. Create multiple backups to prevent any loss.</p>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Organize Your Photos</h3>
+                        <p>Create folders by category: Scene Overview, Your Vehicle, Other Vehicle(s), Documents, Road Conditions, etc. This makes sharing easier.</p>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Contact Your Insurance Company</h3>
+                        <p>Report the accident and file your claim within 24 hours if possible. Have your photos ready to share with your adjuster.</p>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Share High-Quality Versions</h3>
+                        <p>When sending photos to your insurer, use the original high-resolution files. Don't resize or compress them, as this reduces quality.</p>
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Keep Everything</h3>
+                        <p>Don't delete any photos until your claim is completely settled, even if you think some aren't useful. You never know what might be needed later.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+            <h2>Need Help With Your Claim?</h2>
+            <p>Our experienced team at Bill Layne Insurance is here to guide you through the claims process and ensure you get the compensation you deserve.</p>
+            <div class="cta-buttons">
+                <a href="tel:336-835-1993" class="btn btn-primary">📞 Call 336-835-1993</a>
+                <a href="mailto:Save@BillLayneInsurance.com" class="btn btn-secondary">✉️ Email Us</a>
+            </div>
+            <p style="margin-top: 25px; font-size: 0.95rem;">
+                Available 24/7 for accident assistance • Serving North Carolina families since 1995
+            </p>
+        </div>
+
+        <!-- Quick Reference Card -->
+        <div class="content-section" style="background: var(--yellow-light); border: 3px solid var(--yellow-border);">
+            <div class="section-header">
+                <h2>📱 Save This Page</h2>
+                <p style="color: var(--text-gray);">Bookmark this page or save it to your phone's home screen for quick access in an emergency. You can also print the quick checklist at the top to keep in your glove compartment.</p>
+            </div>
+            <div class="text-center" style="margin-top: 20px;">
+                <button class="print-button" onclick="window.print()">🖨️ Print Quick Reference Guide</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <img src="https://i.imgur.com/Z5MxmKE.png" alt="Bill Layne Insurance Agency">
+            </div>
+            <div class="footer-info">
+                <p><strong>Bill Layne Insurance Agency</strong></p>
+                <p>1283 N Bridge St</p>
+                <p>Elkin NC 28621</p>
+            </div>
+            <div class="footer-phone">☎️ 336-835-1993</div>
+            <div class="footer-info">
+                <p>📧 Save@BillLayneInsurance.com</p>
+                <p>🌐 www.BillLayneInsurance.com</p>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 Bill Layne Insurance Agency. All rights reserved.</p>
+                <p style="margin-top: 10px; font-size: 0.85rem;">This guide is for informational purposes only and does not constitute legal advice.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
